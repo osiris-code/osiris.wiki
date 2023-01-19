@@ -1,7 +1,0 @@
-OSIRIS version number follows a sequence-based software versioning scheme `A.B.C`. Each individual identifier has a specific meaning. With each release, the version number of OSIRIS will be incremented depending on the changes. With every new release, changes are documented on the [OSIRIS release page](https://github.com/GoLP-IST/osiris/releases).
-
-The first identifier `A` represents the main version of OSIRIS. Changes on the main version indicate major rework on the OSIRIS framework, such as moving to a new standard. It is an identification for you that major components might have been moved and inputdecks from previous simulations are not expected to be valid and require significant modification.
-
-The second identifier `B` represents minor changes to the main version of OSIRIS. Minor changes are enhancements to OSIRIS without adaptation of the bottom layer framework, e.g. new diagnostics, new solver, speedup improvements. If you are running simulations using a specific minor version of OSIRIS, you might consider changing to a newer one to benefit to benefit from the improvements made.
-
-The third identifier `C` is incremented if bugs are fixed. A bug in OSIRIS is considered as an error, flaw, failure or fault in the OSIRIS `master` branch (further information about branching can be found under [[branchig section of OSIRIS|Branching-model]]).
